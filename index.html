@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planificador de Clases - Estructuras Algorítmicas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="container">
+        <header class="header-main">
+            <div class="header-content">
+                <div class="icon-book">📚</div>
+                <h1 class="title-gradient">Planificador de Clases Docente</h1>
+                <p class="subtitle-tech">Demostración de Estructuras Algorítmicas con JavaScript</p>
+                <div class="tech-badge">
+                    <span>JavaScript</span>
+                    <span>Algoritmos</span>
+                    <span>Educación</span>
+                </div>
+            </div>
+        </header>
+        
+        <div class="grid-modern">
+            <!-- SECCIÓN 1: GENERADOR DE HORARIOS -->
+            <div class="card-glass">
+                <div class="card-header">
+                    <div class="icon-circle">🕐</div>
+                    <h2>Generador de Horario Semanal</h2>
+                </div>
+                
+                <div class="info-tag">
+                    <span class="dot"></span>
+                    Utiliza <strong>estructuras condicionales</strong> y <strong>ciclos</strong>
+                </div>
+                
+                <form id="formHorario" class="form-modern">
+                    <div class="form-group">
+                        <label for="horaInicio">
+                            <span class="label-icon">⏰</span>
+                            Hora de inicio de clases
+                        </label>
+                        <input type="time" id="horaInicio" required value="08:00">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="duracionClase">
+                            <span class="label-icon">⏱️</span>
+                            Duración de cada clase (minutos)
+                        </label>
+                        <input type="number" id="duracionClase" required value="50" min="30" max="120">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="numClases">
+                            <span class="label-icon">🔢</span>
+                            Número de clases por día
+                        </label>
+                        <input type="number" id="numClases" required value="4" min="1" max="8">
+                    </div>
+                    
+                    <button type="submit" class="btn-generate">
+                        <span>Generar Horario</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </form>
+                
+                <div id="resultadoHorario" class="resultado oculto"></div>
+                
+                <div class="algoritmo-box">
+                    <div class="algo-header">🔍 Estructuras algorítmicas utilizadas</div>
+                    <ul class="algo-list">
+                        <li>Ciclo FOR para iterar días y clases</li>
+                        <li>Condicional IF para detectar fines de semana</li>
+                        <li>Arreglos para almacenar días de la semana</li>
+                        <li>Operaciones matemáticas para calcular horarios</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- SECCIÓN 2: PLANIFICADOR DE CLASE -->
+            <div class="card-glass">
+                <div class="card-header">
+                    <div class="icon-circle">📝</div>
+                    <h2>Planificador de Clase Individual</h2>
+                </div>
+                
+                <div class="info-tag">
+                    <span class="dot"></span>
+                    Utiliza <strong>funciones</strong> y <strong>estructuras de datos</strong>
+                </div>
+                
+                <form id="formPlanificacion" class="form-modern">
+                    <div class="form-group">
+                        <label for="materia">
+                            <span class="label-icon">📖</span>
+                            Materia
+                        </label>
+                        <input type="text" id="materia" required placeholder="Ej: Matemáticas">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="tema">
+                            <span class="label-icon">💡</span>
+                            Tema de la clase
+                        </label>
+                        <input type="text" id="tema" required placeholder="Ej: Ecuaciones cuadráticas">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="duracionTotal">
+                            <span class="label-icon">⏳</span>
+                            Duración total (minutos)
+                        </label>
+                        <input type="number" id="duracionTotal" required value="50" min="30" max="180">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="nivel">
+                            <span class="label-icon">🎓</span>
+                            Nivel educativo
+                        </label>
+                        <select id="nivel" required>
+                            <option value="primaria">Primaria</option>
+                            <option value="secundaria" selected>Secundaria</option>
+                            <option value="preparatoria">Preparatoria</option>
+                            <option value="universidad">Universidad</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn-generate">
+                        <span>Planificar Clase</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </form>
+                
+                <div id="resultadoPlanificacion" class="resultado oculto"></div>
+                
+                <div class="algoritmo-box">
+                    <div class="algo-header">🔍 Estructuras algorítmicas utilizadas</div>
+                    <ul class="algo-list">
+                        <li>Funciones para modularizar código</li>
+                        <li>Objetos para estructurar datos</li>
+                        <li>Condicionales SWITCH para diferentes niveles</li>
+                        <li>Cálculos de porcentajes y proporciones</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
